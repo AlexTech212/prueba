@@ -1,0 +1,14 @@
+{
+  "name": "PULSO Chile MVP",
+  "short_name": "PULSO",
+  "description": "MVP territorial para descubrir lugares, actividades y personas compatibles.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1f3d",
+  "theme_color": "#0d9488",
+  "lang": "es-CL",
+  "icons": [
+    { "src": "/pulso-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "/pulso-icon-180.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
